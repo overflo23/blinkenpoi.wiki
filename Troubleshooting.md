@@ -17,8 +17,8 @@ If Clock and Data are swapped, this is no problem, just declare the pins accordi
 #define CLOCKPIN   13
 
 
-# Button1 not working
+# Button 1 not working
 Yes.
 
 There is a strong pulldown resistor on the wemos D1 and we messed that up.
-essentially D8 Pin can only be used as digital OUTPUT but can not be read with INPUT_PULLUP because the external pulldown resistor is too high  ¯\_(ツ)_/¯
+essentially D8 Pin can only be used as digital OUTPUT but can not be read with INPUT_PULLUP because the external pulldown resistor is too high  ¯\\_(ツ)_/¯
